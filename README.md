@@ -2,7 +2,7 @@
 
 A blog web application built as **Capstone Project 3** of **Angela Yu's "The Complete Full-Stack Web Development Bootcamp"** on Udemy. The goal was to build a working blog using Node.js, Express.js and EJS, and I took the opportunity to go further and practice sessions, responsive design, custom modals and EJS partials.
 
-> [**Live demo**](https://capstone-project-3-paoq.onrender.com)
+> [**Live demo**](https://capstone-project-3-2cn2.onrender.com)
 
 ---
 
