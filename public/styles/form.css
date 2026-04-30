@@ -1,0 +1,66 @@
+form{
+    display: flex;
+    flex-direction: column;
+    margin-left: 10%;
+    width: 80%;
+    align-items: flex-start;
+}
+
+label{
+    font-size: 13px;
+    font-weight: 700;
+}
+
+input:not([type="submit"]){
+    width: 80%;
+}
+
+textarea{
+    font-size: 10px;
+    width: 80%;
+    height:200px;
+}
+
+input, textarea{
+    font-size: 10px;
+    margin: 15px 5px;
+    border-radius: 5px;
+        padding: 5px 10px;
+
+}
+
+
+/* Small devices (landscape phones, 576px and up)*/
+@media (min-width: 576px) {
+    textarea{
+        height: 100px;
+    }
+    input, textarea{
+        font-size: 12px;
+    }
+
+}
+
+/* Medium devices (tablets, 768px and up)*/
+@media (min-width: 768px) {  
+    input, textarea{
+        font-size: 16px;
+    }
+
+}
+
+/* Large devices (desktops, 992px and up)*/
+@media (min-width: 992px) {
+    input, textarea{
+        font-size: 18px;
+    }
+
+
+}
+
+/* X-Large devices (large desktops, 1200px and up)*/
+@media (min-width: 1200px) {
+    input, textarea{
+        font-size: 22px;
+    }
+}

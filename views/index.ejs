@@ -1,0 +1,46 @@
+
+    <%- include("partials/header.ejs") %>
+<main>
+    <div class="container">
+        <% if(locals.posts){ 
+            locals.posts.slice().reverse().forEach(post => { %>
+                <div id="<%=post.id %>" class="post">
+                    <h2><%= post.title %></h2>
+                    <div class ="post-content">
+                        <p>
+                            <%= post.content %>
+                        </p>
+                    
+                        <% if(locals.username === post.author){%>
+                            <div class="post-buttons">
+                                <a class="button btn-delete" href="/delete/<%=post.id %>" data-title="<%=post.title %>">Delete</a>
+                                <a class="button" href="/edit/<%=post.id %>"> Edit</a>
+                            </div>
+                        <%}%>
+                    </div>
+                </div>
+
+        <%  });
+        }
+        %>
+        
+        
+    </div>
+</main>
+
+<div id="modal" class="modal-overlay">
+    <div class="modal-box">
+        <p>Do you really want to delete <span id="modal-title"></span>?</p>
+        <div class="modal-buttons">
+            <a id="modal-cancel">Cancel</a>
+            <a id="modal-confirm" href="#">Delete</a>
+        </div>
+    </div>
+</div>
+
+
+<%- include("partials/footer.ejs") %>
+<script src="JS/indexejs.js"></script>
+</body>
+
+</html>
